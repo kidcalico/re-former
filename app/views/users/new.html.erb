@@ -1,5 +1,7 @@
 <h1>New User Form</h1>
 
+<!--
+
 <form action="/users" method="post" accept-charset="UTF-8" data-turbo=false autocomplete="off">
   <label for="username">Username:</label>
   <input type="text" id="username" name="user[username]"><br>
@@ -10,3 +12,21 @@
   <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
   <input type="submit" value="Submit">
 </form>
+
+-->
+
+<%= form_with model: @user do |form| %>
+  <div>
+    <%= form.label :username %>
+    <%= form.text_field :username, placeholder: "Batman123" %>
+  </div>
+  <div>
+    <%= form.label :password %>
+    <%= form.password_field :password, placeholder: "6-20 characters" %>
+  </div>
+  <div>
+    <%= form.label :email %>
+    <%= form.email_field :email, placeholder: "batman@batman.com" %>
+  </div>
+  <%= form.submit %>
+<% end %>
