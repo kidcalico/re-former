@@ -1,0 +1,17 @@
+<h1>Edit User Form</h1>
+
+<%= form_with model: @user, html: { autocomplete: "off" } do |form| %>
+  <div>
+    <%= form.label :username %>
+    <%= form.text_field :username, placeholder: "Batman123" %>
+  </div>
+  <div>
+    <%= form.label :password %>
+    <%= form.password_field :password, placeholder: "6-20 characters" %>
+  </div>
+  <div>
+    <%= form.label :email %>
+    <%= form.email_field :email, placeholder: "batman@batman.com" %>
+  </div>
+  <%= form.submit %>
+<% end %>
