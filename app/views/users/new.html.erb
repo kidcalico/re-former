@@ -15,7 +15,7 @@
 
 -->
 
-<%= form_with model: @user do |form| %>
+<%= form_with model: @user, html: { autocomplete: "off" } do |form| %>
   <div>
     <%= form.label :username %>
     <%= form.text_field :username, placeholder: "Batman123" %>
